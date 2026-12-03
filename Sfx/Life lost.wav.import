@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://wngn0iudpp3d"
+path="res://.godot/imported/Life lost.wav-52f89358cf9c8fff6e609b1dd8206e3d.sample"
+
+[deps]
+
+source_file="res://Sfx/Life lost.wav"
+dest_files=["res://.godot/imported/Life lost.wav-52f89358cf9c8fff6e609b1dd8206e3d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

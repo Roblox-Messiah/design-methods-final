@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bqw28j7wibw4a"
+path="res://.godot/imported/Spongebob Boo-womp Sound Effect.mp3-8a6743b7980d06ea3032235913d862e6.mp3str"
+
+[deps]
+
+source_file="res://Sfx/Spongebob Boo-womp Sound Effect.mp3"
+dest_files=["res://.godot/imported/Spongebob Boo-womp Sound Effect.mp3-8a6743b7980d06ea3032235913d862e6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

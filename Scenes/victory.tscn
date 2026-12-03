@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://bxonmf2x1ql4s"]
+
+[ext_resource type="Script" uid="uid://d0hnqxl11ljhb" path="res://Scripts/victory.gd" id="1_xy5eq"]
+[ext_resource type="Texture2D" uid="uid://b8xoowge2004n" path="res://Art/Main Menu background.jpg" id="2_hbb2g"]
+[ext_resource type="Texture2D" uid="uid://m0ns1vbdbn8k" path="res://Art/Game Over.png" id="3_1dl4n"]
+[ext_resource type="Texture2D" uid="uid://c0bkoxdtwgkna" path="res://Art/Retry btn.png" id="4_vjssh"]
+[ext_resource type="Texture2D" uid="uid://chermi87tstvf" path="res://Art/Retry btn pressed.png" id="5_fxnk1"]
+[ext_resource type="Texture2D" uid="uid://u6arg6bek8bc" path="res://Art/Quit btn.png" id="6_rpxkf"]
+[ext_resource type="Texture2D" uid="uid://bcvo6if47fvrm" path="res://Art/Quit btn pressed.png" id="7_oogxl"]
+[ext_resource type="Texture2D" uid="uid://crlvmba743yst" path="res://Art/Title.png" id="8_hbb2g"]
+
+[node name="Victory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xy5eq")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_hbb2g")
+
+[node name="Title" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -112.000015
+offset_top = -576.0
+offset_right = 1388.0
+offset_bottom = 924.0
+scale = Vector2(0.5114468, 0.5114468)
+texture = ExtResource("3_1dl4n")
+expand_mode = 1
+
+[node name="PlayAgainBtn" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 448.0
+offset_right = 1086.1648
+offset_bottom = 699.4293
+scale = Vector2(0.4097747, 0.41363508)
+texture_normal = ExtResource("4_vjssh")
+texture_pressed = ExtResource("5_fxnk1")
+ignore_texture_size = true
+stretch_mode = 3
+
+[node name="QuitBtn" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 592.0
+offset_right = 1087.2716
+offset_bottom = 846.2942
+scale = Vector2(0.4089752, 0.4089752)
+texture_normal = ExtResource("6_rpxkf")
+texture_pressed = ExtResource("7_oogxl")
+ignore_texture_size = true
+stretch_mode = 3
+
+[node name="Message" type="Label" parent="."]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 32.0
+offset_right = 832.0
+offset_bottom = 128.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 23
+text = "YOU DID IT! You completed the entire process. Unfortunately, it still..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="IterationStamp" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -112.0
+offset_top = -480.0
+offset_right = 1388.0
+offset_bottom = 1020.0
+scale = Vector2(0.44995543, 0.44995543)
+texture = ExtResource("8_hbb2g")

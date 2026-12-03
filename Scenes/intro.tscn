@@ -1,0 +1,71 @@
+[gd_scene load_steps=4 format=3 uid="uid://bawei0if4jck"]
+
+[ext_resource type="Script" uid="uid://c8ot55nvyh2qs" path="res://Scripts/intro.gd" id="1_duh1u"]
+[ext_resource type="Texture2D" uid="uid://b8xoowge2004n" path="res://Art/Main Menu background.jpg" id="2_alxvg"]
+[ext_resource type="PackedScene" uid="uid://bpajoe3si31e1" path="res://Scenes/empathy.tscn" id="2_geirw"]
+
+[node name="Intro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_duh1u")
+next_scene = ExtResource("2_geirw")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_alxvg")
+expand_mode = 1
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 56.0
+offset_right = 1003.0
+offset_bottom = 133.0
+theme_override_colors/font_color = Color(0.9190093, 0, 0.03216578, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.047058824)
+theme_override_font_sizes/font_size = 56
+text = "QUICK, START DESIGNING!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StoryText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -176.0
+offset_right = 204.0
+offset_bottom = 181.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "You're me and you have just begun working on your capstone project. The next 8 month are going to fly by, so you much embark on the design process I went through in this bite sized experience!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ContinueText" type="Label" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 592.0
+offset_right = 842.0
+offset_bottom = 642.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 36
+text = "CLICK - TO - CONTINUE"
+horizontal_alignment = 1
+vertical_alignment = 1

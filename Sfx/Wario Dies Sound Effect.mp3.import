@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://balvymjf04a1f"
+path="res://.godot/imported/Wario Dies Sound Effect.mp3-02e4724b3a5ff6973f3c8865c1b37508.mp3str"
+
+[deps]
+
+source_file="res://Sfx/Wario Dies Sound Effect.mp3"
+dest_files=["res://.godot/imported/Wario Dies Sound Effect.mp3-02e4724b3a5ff6973f3c8865c1b37508.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

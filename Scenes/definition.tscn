@@ -1,0 +1,131 @@
+[gd_scene load_steps=10 format=3 uid="uid://c7lw6hhuk7ogw"]
+
+[ext_resource type="Script" uid="uid://b86nvk6npg66o" path="res://Scripts/definition.gd" id="1_7kb8t"]
+[ext_resource type="Texture2D" uid="uid://dp2rkxlp1uosf" path="res://Art/Level 2.png" id="1_pswlm"]
+[ext_resource type="Texture2D" uid="uid://c3hst3dxtu8gg" path="res://Art/LVL 2.png" id="2_7kb8t"]
+[ext_resource type="PackedScene" uid="uid://ch42ofrmixy7y" path="res://Scenes/ideation.tscn" id="2_g1ld5"]
+[ext_resource type="Texture2D" uid="uid://bmnrmx08n456" path="res://Art/Red sticky Note.png" id="2_nhwc1"]
+[ext_resource type="PackedScene" uid="uid://cadilw53j46fk" path="res://Scenes/lives_display.tscn" id="2_t8a1c"]
+[ext_resource type="Texture2D" uid="uid://ee5unoc1lphu" path="res://Art/Blue sticky Note.png" id="3_g1ld5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_08nsf"]
+bg_color = Color(0.033853274, 0.03385329, 0.033853233, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nhwc1"]
+bg_color = Color(0.67230505, 1.7688051e-06, 6.256998e-07, 1)
+
+[node name="Definition" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7kb8t")
+next_scene = ExtResource("2_g1ld5")
+game_over_scene_path = "uid://b1x62rdqs0vx1"
+time_limit = 14.0
+red_note_count = 7
+blue_note_count = 7
+result_duration = null
+red_note_texture = ExtResource("2_nhwc1")
+blue_note_texture = ExtResource("3_g1ld5")
+note_size = null
+slide_in_duration = null
+instruction_hold_duration = 1.5
+slide_out_duration = null
+overlay_color = Color(0.8392157, 0.8509804, 0.9372549, 1)
+fade_in_duration = null
+fade_out_duration = null
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_pswlm")
+expand_mode = 1
+
+[node name="RedZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 112.0
+offset_top = 320.0
+offset_right = 152.0
+offset_bottom = 360.0
+scale = Vector2(4.403272, 8.811304)
+mouse_filter = 2
+color = Color(0.91764706, 0, 0.09803922, 0.32941177)
+
+[node name="BlueZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 992.0
+offset_top = 320.0
+offset_right = 1032.0
+offset_bottom = 360.0
+scale = Vector2(4.388067, 8.8084545)
+mouse_filter = 2
+color = Color(0, 0.48235294, 0.9137255, 0.32941177)
+
+[node name="SpawnZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 304.0
+offset_top = 320.0
+offset_right = 364.21506
+offset_bottom = 360.0
+scale = Vector2(11.16, 8.92)
+mouse_filter = 2
+color = Color(0.21568628, 0.5764706, 0.23137255, 0.32941177)
+
+[node name="Instruction" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_7kb8t")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ResultsText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -11.5
+offset_right = -88.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.0788743, 3.0788743)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 352.00003
+offset_top = 688.0
+offset_right = 356.00003
+offset_bottom = 715.0
+scale = Vector2(148.37868, 1.0863158)
+theme_override_styles/background = SubResource("StyleBoxFlat_08nsf")
+theme_override_styles/fill = SubResource("StyleBoxFlat_nhwc1")
+max_value = 6.0
+step = 0.0
+value = 6.0
+show_percentage = false
+
+[node name="Lives Display" parent="." instance=ExtResource("2_t8a1c")]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 232.0
+offset_right = 664.0
+offset_bottom = 280.0
+scale = Vector2(1.5224556, 1.5224556)

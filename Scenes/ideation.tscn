@@ -1,0 +1,113 @@
+[gd_scene load_steps=20 format=3 uid="uid://ch42ofrmixy7y"]
+
+[ext_resource type="Texture2D" uid="uid://cc2nshrpaq2hj" path="res://Art/Level 3.jpg" id="1_giwkq"]
+[ext_resource type="Script" uid="uid://crlyv73frfuqu" path="res://Scripts/ideation.gd" id="1_tqlja"]
+[ext_resource type="Texture2D" uid="uid://qu1mxrt2ro6s" path="res://Art/Pencil.png" id="2_e06ao"]
+[ext_resource type="Texture2D" uid="uid://b1grik0hpf0rm" path="res://Art/IMG 1.png" id="2_prke4"]
+[ext_resource type="Texture2D" uid="uid://d2qeybikyvb5y" path="res://Art/LVL 3.png" id="2_tqlja"]
+[ext_resource type="PackedScene" uid="uid://cadilw53j46fk" path="res://Scenes/lives_display.tscn" id="2_wdp2d"]
+[ext_resource type="PackedScene" uid="uid://c8d181a3mvw7x" path="res://Scenes/prototyping.tscn" id="3_8u7hr"]
+[ext_resource type="Texture2D" uid="uid://4x4eaqq3k051" path="res://Art/IMG 2.png" id="3_e06ao"]
+[ext_resource type="Texture2D" uid="uid://bk5ayfvylva8c" path="res://Art/IMG 3.png" id="4_8u7hr"]
+[ext_resource type="Texture2D" uid="uid://2oxvub3fy2rm" path="res://Art/IMG 4.png" id="5_py73q"]
+[ext_resource type="Texture2D" uid="uid://bl2j3enqc6n3p" path="res://Art/IMG 5.png" id="6_vbpna"]
+[ext_resource type="Texture2D" uid="uid://c08pgkj7tnyef" path="res://Art/IMG 6.png" id="7_1floj"]
+[ext_resource type="Texture2D" uid="uid://bqv201id4yw6q" path="res://Art/IMG 7.png" id="8_tuodd"]
+[ext_resource type="Texture2D" uid="uid://bmgdkt7xabps1" path="res://Art/IMG 8.png" id="9_rx1m1"]
+[ext_resource type="Texture2D" uid="uid://bc6o40nwjnibv" path="res://Art/IMG 9.png" id="10_uthhd"]
+[ext_resource type="Texture2D" uid="uid://557p461vtvas" path="res://Art/IMG 10.png" id="11_6horb"]
+[ext_resource type="Texture2D" uid="uid://cl01ru235s8db" path="res://Art/IMG 11.png" id="12_i6wek"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tqlja"]
+bg_color = Color(0.033853274, 0.03385329, 0.033853233, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_phqrh"]
+bg_color = Color(0.67230505, 1.7688051e-06, 6.256998e-07, 1)
+
+[node name="Ideation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tqlja")
+pencil_cursor = ExtResource("2_e06ao")
+next_scene = ExtResource("3_8u7hr")
+sketch_count = 8
+spawn_interval = 0.7999999999999999
+sketch_textures = Array[Texture2D]([ExtResource("2_prke4"), ExtResource("3_e06ao"), ExtResource("4_8u7hr"), ExtResource("5_py73q"), ExtResource("6_vbpna"), ExtResource("7_1floj"), ExtResource("8_tuodd"), ExtResource("9_rx1m1"), ExtResource("10_uthhd"), ExtResource("11_6horb"), ExtResource("12_i6wek")])
+instruction_hold_duration = 1.5
+overlay_color = Color(0.8392157, 0.8509804, 0.9372549, 1)
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_giwkq")
+expand_mode = 1
+
+[node name="SpawnZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 432.0
+offset_top = 96.0
+offset_right = 472.0
+offset_bottom = 136.0
+scale = Vector2(10.5199995, 14.04)
+mouse_filter = 2
+color = Color(0.21568628, 0.5764706, 0.23137255, 0.32941177)
+
+[node name="Instruction" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_tqlja")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimeBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 352.00003
+offset_top = 688.0
+offset_right = 356.00003
+offset_bottom = 715.0
+scale = Vector2(148.37868, 1.0863158)
+theme_override_styles/background = SubResource("StyleBoxFlat_tqlja")
+theme_override_styles/fill = SubResource("StyleBoxFlat_phqrh")
+max_value = 6.0
+step = 0.0
+value = 6.0
+show_percentage = false
+
+[node name="Lives Display" parent="." instance=ExtResource("2_wdp2d")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 56.000015
+offset_right = 296.0
+offset_bottom = 104.000015
+scale = Vector2(1.5224556, 1.5224556)
+
+[node name="ResultsText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -11.5
+offset_right = -88.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.0788743, 3.0788743)
+horizontal_alignment = 1
+vertical_alignment = 1

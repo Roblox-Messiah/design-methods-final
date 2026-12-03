@@ -1,0 +1,130 @@
+[gd_scene load_steps=12 format=3 uid="uid://nuo538u0p7f6"]
+
+[ext_resource type="Script" uid="uid://cphf28bef4dyj" path="res://Scripts/assessment.gd" id="1_6x2bb"]
+[ext_resource type="Texture2D" uid="uid://bu07eycpflcpr" path="res://Art/Level 6.jpg" id="1_h1obv"]
+[ext_resource type="PackedScene" uid="uid://cadilw53j46fk" path="res://Scenes/lives_display.tscn" id="2_kvo7b"]
+[ext_resource type="PackedScene" uid="uid://bxonmf2x1ql4s" path="res://Scenes/victory.tscn" id="2_mhkyq"]
+[ext_resource type="Texture2D" uid="uid://vtnitfbjiol2" path="res://Art/L6 Guy 1.png" id="2_smy7a"]
+[ext_resource type="Texture2D" uid="uid://b2njvsnu464j4" path="res://Art/L6 Guy 3.png" id="3_rqx3i"]
+[ext_resource type="Texture2D" uid="uid://cqbrl1wtwugrn" path="res://Art/LVL 6.png" id="4_6x2bb"]
+[ext_resource type="Texture2D" uid="uid://fd00b5rcm5xe" path="res://Art/L6 Guy 2.png" id="4_mhkyq"]
+[ext_resource type="Texture2D" uid="uid://cfm4torkvuleb" path="res://Art/Feedback.png" id="5_vh4sb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6x2bb"]
+bg_color = Color(0.033853274, 0.03385329, 0.033853233, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_83n24"]
+bg_color = Color(0.67230505, 1.7688051e-06, 6.256998e-07, 1)
+
+[node name="Assessment" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6x2bb")
+next_scene = ExtResource("2_mhkyq")
+game_over_scene_path = null
+bubble_count = null
+spawn_interval = null
+fall_speed = null
+move_speed = null
+result_duration = null
+idle_texture = ExtResource("2_smy7a")
+left_texture = ExtResource("3_rqx3i")
+right_texture = ExtResource("4_mhkyq")
+bubble_textures = Array[Texture2D]([ExtResource("5_vh4sb")])
+bubble_size = null
+spawn_margin = null
+catch_width_ratio = null
+reachability_factor = null
+slide_in_duration = null
+instruction_hold_duration = 1.5
+slide_out_duration = null
+overlay_color = Color(0.8392157, 0.8509804, 0.9372549, 1)
+fade_in_duration = null
+fade_out_duration = null
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_h1obv")
+expand_mode = 1
+
+[node name="SpawnZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 120.0
+offset_top = 32.0
+offset_right = 1170.42
+offset_bottom = 678.735
+mouse_filter = 2
+color = Color(0.21568628, 0.5764706, 0.23137255, 0.32941177)
+
+[node name="Character" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 264.0
+offset_right = 768.0
+offset_bottom = 520.0
+texture = ExtResource("2_smy7a")
+
+[node name="TimeBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 16.0
+offset_right = 340.0
+offset_bottom = 43.0
+scale = Vector2(148.37868, 1.0863158)
+theme_override_styles/background = SubResource("StyleBoxFlat_6x2bb")
+theme_override_styles/fill = SubResource("StyleBoxFlat_83n24")
+max_value = 6.0
+step = 0.0
+value = 6.0
+show_percentage = false
+
+[node name="Lives Display" parent="." instance=ExtResource("2_kvo7b")]
+layout_mode = 0
+offset_left = 88.00001
+offset_right = 240.0
+offset_bottom = 48.000004
+scale = Vector2(1.5224556, 1.5224556)
+
+[node name="ResultsText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -11.5
+offset_right = -88.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.0788743, 3.0788743)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instruction" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_6x2bb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CaughtText" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

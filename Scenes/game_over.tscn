@@ -1,0 +1,61 @@
+[gd_scene load_steps=8 format=3 uid="uid://b1x62rdqs0vx1"]
+
+[ext_resource type="Script" uid="uid://5ydhjolual4q" path="res://Scripts/game_over.gd" id="1_ojehl"]
+[ext_resource type="Texture2D" uid="uid://b8xoowge2004n" path="res://Art/Main Menu background.jpg" id="2_ek8ke"]
+[ext_resource type="Texture2D" uid="uid://m0ns1vbdbn8k" path="res://Art/Game Over.png" id="3_eoghk"]
+[ext_resource type="Texture2D" uid="uid://c0bkoxdtwgkna" path="res://Art/Retry btn.png" id="4_rjluv"]
+[ext_resource type="Texture2D" uid="uid://chermi87tstvf" path="res://Art/Retry btn pressed.png" id="5_gjtdd"]
+[ext_resource type="Texture2D" uid="uid://u6arg6bek8bc" path="res://Art/Quit btn.png" id="6_uylih"]
+[ext_resource type="Texture2D" uid="uid://bcvo6if47fvrm" path="res://Art/Quit btn pressed.png" id="7_3817r"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ojehl")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ek8ke")
+
+[node name="Title" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -112.000015
+offset_top = -576.0
+offset_right = 1388.0
+offset_bottom = 924.0
+scale = Vector2(0.5114468, 0.5114468)
+texture = ExtResource("3_eoghk")
+expand_mode = 1
+
+[node name="RetryBtn" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 376.0
+offset_right = 1086.1648
+offset_bottom = 627.4293
+scale = Vector2(0.4097747, 0.41363508)
+texture_normal = ExtResource("4_rjluv")
+texture_pressed = ExtResource("5_gjtdd")
+ignore_texture_size = true
+stretch_mode = 3
+
+[node name="QuitBtn" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 560.0
+offset_right = 1087.2716
+offset_bottom = 814.2942
+scale = Vector2(0.4089752, 0.4089752)
+texture_normal = ExtResource("6_uylih")
+texture_pressed = ExtResource("7_3817r")
+ignore_texture_size = true
+stretch_mode = 3

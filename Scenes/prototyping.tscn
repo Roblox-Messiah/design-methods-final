@@ -1,0 +1,167 @@
+[gd_scene load_steps=15 format=3 uid="uid://c8d181a3mvw7x"]
+
+[ext_resource type="Texture2D" uid="uid://ch2sw3na3hakl" path="res://Art/Level 4.png" id="1_hl27g"]
+[ext_resource type="Script" uid="uid://b80wiqhkdjv50" path="res://Scripts/prototyping.gd" id="1_lkkaj"]
+[ext_resource type="Texture2D" uid="uid://dnmxknilav7im" path="res://Art/L4 Guy 1.png" id="2_ibd2s"]
+[ext_resource type="Texture2D" uid="uid://dtk8v4xi3phko" path="res://Art/Left Arrow.png" id="2_lkkaj"]
+[ext_resource type="PackedScene" uid="uid://bbs5shkv1ypo4" path="res://Scenes/testing.tscn" id="2_ypqbl"]
+[ext_resource type="Texture2D" uid="uid://bsh5qw4xtxhdk" path="res://Art/Down Arrow.png" id="3_1b3xm"]
+[ext_resource type="Texture2D" uid="uid://dnie16jmyc4so" path="res://Art/L4 Guy 2.png" id="3_ypqbl"]
+[ext_resource type="Texture2D" uid="uid://dl31yf6qvevoh" path="res://Art/Up Arrow.png" id="4_danp8"]
+[ext_resource type="Texture2D" uid="uid://dcgldb7h2g52i" path="res://Art/L4 Guy 3.png" id="4_qhnh0"]
+[ext_resource type="Texture2D" uid="uid://byrmhjregntey" path="res://Art/Right Arrow.png" id="5_ibd2s"]
+[ext_resource type="Texture2D" uid="uid://cvjwhdrrlur3v" path="res://Art/LVL 4.png" id="6_ypqbl"]
+[ext_resource type="PackedScene" uid="uid://cadilw53j46fk" path="res://Scenes/lives_display.tscn" id="7_qhnh0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i1ngh"]
+bg_color = Color(0.033853274, 0.03385329, 0.033853233, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a4ion"]
+bg_color = Color(0.67230505, 1.7688051e-06, 6.256998e-07, 1)
+
+[node name="Prototyping" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lkkaj")
+next_scene = ExtResource("2_ypqbl")
+game_over_scene_path = null
+note_count = 25
+note_interval = 0.55
+travel_time = 0.8999999999999999
+hit_window = null
+penalize_other_keys = null
+result_duration = null
+idle_texture = ExtResource("2_ibd2s")
+react_texture = ExtResource("3_ypqbl")
+fail_texture = ExtResource("4_qhnh0")
+reaction_duration = null
+arrow_idle_color = null
+arrow_pressed_color = null
+falling_arrow_color = null
+arrow_flash_duration = null
+arrow_spawn_margin = null
+slide_in_duration = null
+instruction_hold_duration = 1.5
+slide_out_duration = null
+overlay_color = Color(0.8392157, 0.8509804, 0.9372549, 1)
+fade_in_duration = null
+fade_out_duration = null
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_hl27g")
+expand_mode = 1
+
+[node name="Character" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 251.0
+offset_top = 237.0
+offset_right = 507.0
+offset_bottom = 493.0
+mouse_filter = 2
+texture = ExtResource("2_ibd2s")
+
+[node name="ArrowLeft" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 648.0
+offset_top = 416.0
+offset_right = 1008.0
+offset_bottom = 776.0
+mouse_filter = 2
+texture = ExtResource("2_lkkaj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArrowDown" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 736.0
+offset_top = 416.0
+offset_right = 1096.0
+offset_bottom = 776.0
+mouse_filter = 2
+texture = ExtResource("3_1b3xm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArrowUp" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 856.0
+offset_top = 416.0
+offset_right = 1216.0
+offset_bottom = 776.0
+mouse_filter = 2
+texture = ExtResource("4_danp8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArrowRight" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 968.0
+offset_top = 416.0
+offset_right = 1328.0
+offset_bottom = 776.0
+mouse_filter = 2
+texture = ExtResource("5_ibd2s")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Instruction" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_ypqbl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimeBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 16.0
+offset_right = 108.0
+offset_bottom = 43.0
+scale = Vector2(148.37868, 1.0863158)
+theme_override_styles/background = SubResource("StyleBoxFlat_i1ngh")
+theme_override_styles/fill = SubResource("StyleBoxFlat_a4ion")
+max_value = 6.0
+step = 0.0
+value = 6.0
+show_percentage = false
+
+[node name="Lives Display" parent="." instance=ExtResource("7_qhnh0")]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 56.000015
+offset_right = 256.0
+offset_bottom = 104.000015
+scale = Vector2(1.5224556, 1.5224556)
+
+[node name="ResultsText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -11.5
+offset_right = -88.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.0788743, 3.0788743)
+horizontal_alignment = 1
+vertical_alignment = 1

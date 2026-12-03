@@ -1,0 +1,137 @@
+[gd_scene load_steps=14 format=3 uid="uid://bbs5shkv1ypo4"]
+
+[ext_resource type="Script" uid="uid://ji64d4008s7f" path="res://Scripts/testing.gd" id="1_4ppfb"]
+[ext_resource type="Texture2D" uid="uid://2xl3yh6ifyhf" path="res://Art/Level 5.png" id="1_siu27"]
+[ext_resource type="PackedScene" uid="uid://nuo538u0p7f6" path="res://Scenes/assessment.tscn" id="2_383b8"]
+[ext_resource type="PackedScene" uid="uid://cadilw53j46fk" path="res://Scenes/lives_display.tscn" id="2_sx6hp"]
+[ext_resource type="Texture2D" uid="uid://byogsd8je7ugk" path="res://Art/Bug 1.png" id="2_x6ncj"]
+[ext_resource type="Texture2D" uid="uid://b8prcmbl3h62e" path="res://Art/Bug 2.png" id="3_383b8"]
+[ext_resource type="Texture2D" uid="uid://bu0tgnhb5j3at" path="res://Art/LVL 5.png" id="3_sx6hp"]
+[ext_resource type="Texture2D" uid="uid://b8wjkj2hlwrxj" path="res://Art/Splat.png" id="4_17ygw"]
+[ext_resource type="Texture2D" uid="uid://dun47wfqt3akd" path="res://Art/Hammer 1.png" id="5_4u8n4"]
+[ext_resource type="Texture2D" uid="uid://i3wii67otl4t" path="res://Art/Hammer 2.png" id="6_2343q"]
+[ext_resource type="Texture2D" uid="uid://q61vy50iv1ef" path="res://Art/Hammer 3.png" id="7_xi0es"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ppfb"]
+bg_color = Color(0.033853274, 0.03385329, 0.033853233, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8si1v"]
+bg_color = Color(0.67230505, 1.7688051e-06, 6.256998e-07, 1)
+
+[node name="Testing" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4ppfb")
+next_scene = ExtResource("2_383b8")
+game_over_scene_path = null
+time_limit = null
+regular_bug_count = 8
+tough_bug_count = 4
+result_duration = null
+regular_bug_texture = ExtResource("2_x6ncj")
+tough_bug_texture = ExtResource("3_383b8")
+splat_texture = ExtResource("4_17ygw")
+regular_bug_health = null
+regular_bug_size = null
+regular_bug_speed = null
+tough_bug_health = null
+tough_bug_size = null
+tough_bug_speed = null
+turn_speed = null
+min_walk_duration = null
+max_walk_duration = null
+min_turn_angle = null
+max_turn_angle = null
+regular_rotation_offset = null
+tough_rotation_offset = null
+hit_flash_color = null
+hit_flash_duration = null
+splat_size_multiplier = null
+hammer_idle_texture = ExtResource("5_4u8n4")
+hammer_windup_texture = ExtResource("6_2343q")
+hammer_contact_texture = ExtResource("7_xi0es")
+hammer_idle_hotspot = Vector2(64, 80)
+hammer_windup_hotspot = Vector2(64, 80)
+hammer_contact_hotspot = Vector2(64, 80)
+windup_duration = null
+contact_duration = null
+slide_in_duration = null
+instruction_hold_duration = 1.5
+slide_out_duration = null
+overlay_color = Color(0.8392157, 0.8509804, 0.9372549, 1)
+fade_in_duration = null
+fade_out_duration = null
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_siu27")
+expand_mode = 1
+
+[node name="SpawnZone" type="ColorRect" parent="."]
+layout_mode = 1
+offset_left = 248.0
+offset_top = 96.0
+offset_right = 1000.38
+offset_bottom = 582.985
+mouse_filter = 2
+color = Color(0.21568628, 0.5764706, 0.23137255, 0.32941177)
+
+[node name="TimeBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 16.0
+offset_right = 340.0
+offset_bottom = 43.0
+scale = Vector2(148.37868, 1.0863158)
+theme_override_styles/background = SubResource("StyleBoxFlat_4ppfb")
+theme_override_styles/fill = SubResource("StyleBoxFlat_8si1v")
+max_value = 6.0
+step = 0.0
+value = 6.0
+show_percentage = false
+
+[node name="Lives Display" parent="." instance=ExtResource("2_sx6hp")]
+layout_mode = 0
+offset_left = 88.00001
+offset_right = 240.0
+offset_bottom = 48.000004
+scale = Vector2(1.5224556, 1.5224556)
+
+[node name="ResultsText" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -11.5
+offset_right = -88.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.0788743, 3.0788743)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instruction" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_sx6hp")
+expand_mode = 1
+stretch_mode = 5

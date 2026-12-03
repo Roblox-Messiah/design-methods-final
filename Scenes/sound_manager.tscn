@@ -1,0 +1,29 @@
+[gd_scene load_steps=13 format=3 uid="uid://cgw8ardqu7c07"]
+
+[ext_resource type="Script" uid="uid://dlgscafavd10l" path="res://Scripts/sound_manger.gd" id="1_k2v34"]
+[ext_resource type="AudioStream" uid="uid://chu3m5gk2cn6x" path="res://Sfx/Button.wav" id="2_fmdu3"]
+[ext_resource type="AudioStream" uid="uid://wngn0iudpp3d" path="res://Sfx/Life lost.wav" id="3_24a7y"]
+[ext_resource type="AudioStream" uid="uid://cn6kbn75gyjir" path="res://Sfx/Minigame win.wav" id="4_bdrn4"]
+[ext_resource type="AudioStream" uid="uid://djo6n4pn8vojj" path="res://Sfx/sticky note.wav" id="6_h0di3"]
+[ext_resource type="AudioStream" uid="uid://ygd3a4e043ew" path="res://Sfx/paper.wav" id="7_h0di3"]
+[ext_resource type="AudioStream" uid="uid://vktc0npktviy" path="res://Sfx/Arrow hit.wav" id="8_grhs3"]
+[ext_resource type="AudioStream" uid="uid://6trj38837lrf" path="res://Sfx/Squeaky Toy Sound Effect.mp3" id="9_64c21"]
+[ext_resource type="AudioStream" uid="uid://d1e3ufmyp2ml4" path="res://Sfx/BugDeath.wav" id="10_srgn8"]
+[ext_resource type="AudioStream" uid="uid://fp3b16caf7mw" path="res://Sfx/Feedback.wav" id="11_hiyhe"]
+[ext_resource type="AudioStream" uid="uid://balvymjf04a1f" path="res://Sfx/Wario Dies Sound Effect.mp3" id="12_2wvv5"]
+[ext_resource type="AudioStream" uid="uid://brx4k3t2lrwpg" path="res://Sfx/Happy Wheels victory green screen.mp3" id="13_d7in2"]
+
+[node name="SoundManager" type="Node"]
+script = ExtResource("1_k2v34")
+button_click = ExtResource("2_fmdu3")
+life_lost = ExtResource("3_24a7y")
+microgame_success = ExtResource("4_bdrn4")
+typing = ExtResource("8_grhs3")
+note_pickup = ExtResource("6_h0di3")
+sketch_draw = ExtResource("7_h0di3")
+arrow_hit = ExtResource("8_grhs3")
+hammer_swing = ExtResource("9_64c21")
+bug_splat = ExtResource("10_srgn8")
+feedback_catch = ExtResource("11_hiyhe")
+game_over = ExtResource("12_2wvv5")
+victory = ExtResource("13_d7in2")

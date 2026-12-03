@@ -1,0 +1,13 @@
+[gd_scene load_steps=5 format=3 uid="uid://bnyep34sbki0w"]
+
+[ext_resource type="Script" uid="uid://d0vd3ddrap1ei" path="res://Scripts/cursor_manager.gd" id="1_rk33p"]
+[ext_resource type="Texture2D" uid="uid://h0ab5kgsw0oj" path="res://Art/Hand - neutral.png" id="2_mme0e"]
+[ext_resource type="Texture2D" uid="uid://c8i2mpclkpuhp" path="res://Art/Hand - reach.png" id="3_lvi1c"]
+[ext_resource type="Texture2D" uid="uid://c06ltqwmdhg2c" path="res://Art/Hand - closed.png" id="4_jqjjl"]
+
+[node name="CursorManager" type="Node"]
+script = ExtResource("1_rk33p")
+cursor_neutral = ExtResource("2_mme0e")
+cursor_hover = ExtResource("3_lvi1c")
+cursor_click = ExtResource("4_jqjjl")
+click_hotspot = Vector2(64, 0)

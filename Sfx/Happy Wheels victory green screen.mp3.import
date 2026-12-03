@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://brx4k3t2lrwpg"
+path="res://.godot/imported/Happy Wheels victory green screen.mp3-35ede1515a16d1737cb59055f345b3af.mp3str"
+
+[deps]
+
+source_file="res://Sfx/Happy Wheels victory green screen.mp3"
+dest_files=["res://.godot/imported/Happy Wheels victory green screen.mp3-35ede1515a16d1737cb59055f345b3af.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
